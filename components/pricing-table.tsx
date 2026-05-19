@@ -20,8 +20,8 @@ const packages = [
     name: "Büyüme",
     subtitle: "Gelişmiş",
     services: {
-      cafe: ["Logo Tasarımı", "Kartvizit Tasarımı", "1 Afiş Tasarımı", "3 Post Dosyası", "2 Reels Dosyası", "Maps Düzenleme"],
-      emlak: ["Logo Tasarımı", "Kartvizit Tasarımı", "1 Afiş Tasarımı", "3 Post Dosyası", "2 Reels Dosyası", "Maps Düzenleme"],
+      cafe: [,"Masa Rezervasyonu","Logo Tasarımı", "Kartvizit Tasarımı", "1 Afiş Tasarımı", "3 Post Dosyası", "2 Reels Dosyası", "Maps Düzenleme"],
+      emlak: ["Logo Tasarımı", "Kartvizit Tasarımı", "1 Afiş Tasarımı", "3 Post Dosyası", "2 Reels Dosyası", "Maps Düzenleme","İlan Taslağı ve AI Prompt Seti"],
       dis: ["Logo Tasarımı", "Kartvizit Tasarımı", "1 Afiş Tasarımı", "3 Post Dosyası", "2 Reels Dosyası", "Maps Düzenleme"],
     },
   },
